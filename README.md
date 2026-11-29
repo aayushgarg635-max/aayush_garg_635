@@ -13,7 +13,7 @@ I am Aayush garg
 -In upcoming time i will also upskill myself in 
 - Data structures and algorithims
 - web dev in HTML/CSS/JAVASCRIPT/TYPESCRIPT
-- AI tools like CHATGPT/CLAUDE/PERPLEXITY/NOTEBOOKLM(for study)
+- AI tools like CHATGPT/CLAUDE/PERPLEXITY/NOTEBOOKLM/STITCH AI/WISPOR(for study)
 - rust and golang
 I am a GATE aspirant so i am also preparing for
 - core computer science topics like
