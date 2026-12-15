@@ -15,7 +15,6 @@ I am Aayush garg
 - web dev in HTML/CSS/JAVASCRIPT/TYPESCRIPT
 - AI tools like CHATGPT/CLAUDE/PERPLEXITY/NOTEBOOKLM/STITCH AI/WISPOR
 - rust and golang
-I am a GATE aspirant so i am also preparing for
 - core computer science topics like
 - - DBMS
   - OS
