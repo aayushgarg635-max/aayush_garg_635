@@ -5,6 +5,7 @@ I am Aayush garg
 
 ###
 - python
+- C/C++
 - Git 
 - Github
 - VS code
@@ -21,4 +22,5 @@ I am Aayush garg
   - CN
   - TOC etc
 with aptitude and mathematics as well
+With AI MODELS,LLMs,RAG AI,AGENTIC AI and etc topics
 I am currently using harry one shots and courses for prograaming i will later use it for web development course.
